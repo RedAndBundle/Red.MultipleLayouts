@@ -1,6 +1,6 @@
 {
   "id": "31e6154c-7bb5-4d51-a415-ccf39e06043f",
-  "applicationInsightsConnectionString": "daf58898-4ae6-4687-8adf-9f241dd9f5b4",
+  "applicationInsightsConnectionString": "InstrumentationKey=03bba915-2ca2-4cd6-b890-a54cb89f12f1;IngestionEndpoint=https://westeurope-5.in.applicationinsights.azure.com/;LiveEndpoint=https://westeurope.livediagnostics.monitor.azure.com/;ApplicationId=c116139f-4987-48ca-ab4a-afa85b16a92a",
   "name": "Multiple Report Layout Selector",
   "publisher": "Red and Bundle",
   "version": "3.3.0.0",
