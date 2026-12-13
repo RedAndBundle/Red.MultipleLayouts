@@ -1,15 +1,15 @@
 {
   "id": "6d10b43b-3a51-4b72-8332-c1b2a4c753fd",
-  "applicationInsightsConnectionString": "daf58898-4ae6-4687-8adf-9f241dd9f5b4",
+  "applicationInsightsConnectionString": "InstrumentationKey=03bba915-2ca2-4cd6-b890-a54cb89f12f1;IngestionEndpoint=https://westeurope-5.in.applicationinsights.azure.com/;LiveEndpoint=https://westeurope.livediagnostics.monitor.azure.com/;ApplicationId=c116139f-4987-48ca-ab4a-afa85b16a92a",
   "name": "Red.MultipleLayouts.Dev",
   "publisher": "Red and Bundle",
   "version": "3.3.0.0",
   "brief": "Red Multiple Layouts development project",
   "description": "Development project for Red.MultipleLayouts",
   "privacyStatement": "https://redandbundle.com/privacy/",
-  "EULA": "https://redandbundle.github.io/Red.MultipleLayouts.Doc/#/EULA",
-  "help": "https://redandbundle.github.io/Red.MultipleLayouts.Doc",
-  "url": "https://redandbundle.com",
+  "EULA": "https://multilayout.redandbundle.com/eula",
+  "help": "https://multilayout.redandbundle.com/docs/00%20introduction",
+  "url": "https://multilayout.redandbundle.com/",
   "logo": "Red.MultipleLayouts/images/Appsource_logo_large_text.png",
   "dependencies": [
     {
